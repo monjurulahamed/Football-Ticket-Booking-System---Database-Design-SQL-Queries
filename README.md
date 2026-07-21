@@ -11,9 +11,11 @@ This database has three main entities — **Users**, **Matches**, and **Bookings
 The full ER diagram has been created in Lucidchart:
 
 🔗 [View ER Diagram — Lucidchart](https://lucid.app/lucidchart/ce62acf8-3aa8-4d5c-accc-de93d784be11/edit?viewport_loc=-171%2C-103%2C1777%2C1021%2C0_0&invitationId=inv_16e2bd94-6b2b-4448-b208-8ad45e6fbba9)
-🎥 Recording
 
-🔗 Watch Recording — Google Drive
+## 🎥 Recording
+
+🔗 [Watch Recording — Google Drive](https://drive.google.com/file/d/1lh9RxsAqi0hM1wySDqBpI5QNEvm8Rz50/view?usp=sharing)
+
 ## 🗄️ Database Schema
 
 ### 1. Users
